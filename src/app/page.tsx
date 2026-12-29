@@ -333,13 +333,43 @@ export default function HomePage() {
                         </li>
                       ))}
                     </ul>
+                    
                     <Link
-                      href={`/sectors/${sector.slug}`}
-                      className="mt-6 inline-flex items-center justify-center gap-2 rounded-full bg-navy-50 text-navy-800 border border-navy-200 px-5 py-2.5 font-display text-sm font-bold group-hover:bg-navy-btn group-hover:text-white group-hover:border-transparent transition-all"
-                    >
-                      Explore {sector.slug.charAt(0).toUpperCase() + sector.slug.slice(1)}
-                      <ArrowRight className="h-4 w-4" />
-                    </Link>
+  href={`/sectors/${sector.slug}`}
+  className="
+    mt-6
+    inline-flex
+    items-center
+    justify-center
+    gap-2
+    w-full
+    rounded-full
+    bg-[#f1f4fc]
+    text-[#172744]
+    border border-[#d5dce9]
+    px-5 py-3
+    font-display
+    text-sm
+    font-bold
+    transition-all duration-300 ease-in-out
+    hover:bg-[#142d55]
+    hover:text-white
+    hover:border-[#142d55]
+    hover:shadow-lg
+    hover:-translate-y-1
+    focus-visible:outline-none
+    focus-visible:ring-2
+    focus-visible:ring-blue-500
+  "
+>
+  <span>
+    Explore {sector.slug.charAt(0).toUpperCase() + sector.slug.slice(1)}
+  </span>
+
+  <ArrowRight
+    className="h-4 w-4 shrink-0 transition-transform duration-300 group-hover:translate-x-1"
+  />
+</Link>
                   </div>
                 </article>
               </Reveal>

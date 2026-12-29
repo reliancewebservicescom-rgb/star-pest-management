@@ -183,13 +183,7 @@ export function ServiceCatalog({
                     View Service Page
                     <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
                   </Link>
-                  <button
-                    type="button"
-                    onClick={() => setSelected(svc)}
-                    className="font-display text-xs font-semibold text-slate-500 hover:text-navy-900 underline underline-offset-2 transition-colors"
-                  >
-                    Quick View
-                  </button>
+                 
                 </div>
 
                 <a
